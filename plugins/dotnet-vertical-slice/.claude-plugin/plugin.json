@@ -1,0 +1,13 @@
+{
+  "name": "dotnet-vertical-slice",
+  "displayName": "Vertical Slice Architecture para .NET",
+  "version": "1.0.0",
+  "description": "Padrao normativo para construir e revisar servicos .NET 10 (LTS) com Vertical Slices, Minimal APIs, Aspire, EF Core, FluentValidation e OpenTelemetry.",
+  "author": {
+    "name": "Guilherme Salvi",
+    "url": "https://github.com/guilhermesalvi"
+  },
+  "repository": "https://github.com/guilhermesalvi/sample-overdraft-api",
+  "license": "MIT",
+  "keywords": ["dotnet", "vertical-slice", "minimal-api", "aspire", "opentelemetry", "efcore", "architecture"]
+}
