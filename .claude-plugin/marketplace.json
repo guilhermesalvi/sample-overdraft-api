@@ -1,0 +1,24 @@
+{
+  "name": "dotnet-standards",
+  "owner": {
+    "name": "Guilherme Salvi",
+    "url": "https://github.com/guilhermesalvi"
+  },
+  "description": "Padroes de arquitetura para servicos .NET mantidos por Guilherme Salvi.",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "dotnet-vertical-slice",
+      "displayName": "Vertical Slice Architecture para .NET",
+      "source": "./plugins/dotnet-vertical-slice",
+      "description": "Padrao normativo para servicos .NET 10 com Vertical Slices, Minimal APIs, Aspire, EF Core e OpenTelemetry.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Guilherme Salvi",
+        "url": "https://github.com/guilhermesalvi"
+      },
+      "keywords": ["dotnet", "vertical-slice", "minimal-api", "aspire", "opentelemetry", "efcore"],
+      "category": "architecture"
+    }
+  ]
+}
